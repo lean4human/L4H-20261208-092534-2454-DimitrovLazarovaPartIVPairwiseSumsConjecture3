@@ -9,5 +9,34 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-092534-2454-DimitrovLazarovaPartIVPairwiseSumsConjecture3",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every pair of integers $n \\geq 2$ and $k \\geq 1$, the Euler totient, Dedekind psi and sum-of-divisors functions satisfy\n\n$$\n\\frac{(\\varphi(n)+\\psi(n))^{3k}+(\\psi(n)+\\sigma(n))^{3k}+(\\varphi(n)+\\sigma(n))^{3k}}\n{(\\varphi(n)+\\psi(n))^k(\\psi(n)+\\sigma(n))^k(\\varphi(n)+\\sigma(n))^k}\n\\geq \\frac{2n^{3k}+(n+1)^{3k}}{n^{2k}(n+1)^k}.\n$$",
+          "title": "Dimitrov and Lazarova’s Part IV Conjecture 3 on powered pairwise sums",
+          "value": "This inequality extends the lower bound of Theorem 3 to all positive integer powers. It compares the sum of cubes of the three powered pairwise sums to their product, with a bound depending only on n and k."
+        },
+        "zh": {
+          "statement": "对任意整数 $n \\geq 2$ 和 $k \\geq 1$，欧拉函数、戴德金 psi 函数与正因数和函数满足\n\n$$\n\\frac{(\\varphi(n)+\\psi(n))^{3k}+(\\psi(n)+\\sigma(n))^{3k}+(\\varphi(n)+\\sigma(n))^{3k}}\n{(\\varphi(n)+\\psi(n))^k(\\psi(n)+\\sigma(n))^k(\\varphi(n)+\\sigma(n))^k}\n\\geq \\frac{2n^{3k}+(n+1)^{3k}}{n^{2k}(n+1)^k}.\n$$",
+          "title": "Dimitrov 与 Lazarova 第 IV 部分猜想 3：三种算术函数两两和的幂",
+          "value": "该不等式把定理 3 的下界推广到所有正整数指数。它给出三个两两和取幂后，其立方和与乘积之比的下界，该下界只依赖于 n 和 k。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Stoyan Dimitrov",
+          "Meglena Lazarova"
+        ],
+        "locator": "DOI 10.3390/math14213935, §4, Conjecture 3, p. 13. Function definitions in §1, pp. 1–2.",
+        "path": "README.md",
+        "prior_credit": "Stoyan Dimitrov and Meglena Lazarova posed the conjecture and proved the case k = 1 in §3, Theorem 3, equation (11). The later TrureTuring theorem DimitrovPartIVC3.result proves the complete family for all n ≥ 2 and k ≥ 1.",
+        "revision": "2632feeb27081017e4f13daa8fc4da6a9a863ad7",
+        "sha256": "a2778f8388b582a978f2351871cf3a8869309459b9f19a75776fd7734e2987a8"
+      },
+      "state": "preparing",
+      "target_digest": "aa5d20124c4636053757861a4cedf3c2ac6136c15af6fea15ffca1ee6d21eed5"
+    }
+  }
 }
