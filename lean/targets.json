@@ -24,6 +24,30 @@
           "value": "该不等式把定理 3 的下界推广到所有正整数指数。它给出三个两两和取幂后，其立方和与乘积之比的下界，该下界只依赖于 n 和 k。"
         }
       },
+      "review": {
+        "boundary_cases": "The endpoint n=2, k=1 is included and has (φ,ψ,σ)=(1,3,3). Both sides equal 43/12. Composite n and k>1 are also included.",
+        "correspondence": {
+          "conclusion": "The quotient of the sum of cubes of the three powered pairwise sums by their product is at least (2 n^(3k) + (n+1)^(3k)) / (n^(2k)(n+1)^k).",
+          "correspondence": "The natural binders with lower bounds represent exactly the source integer ranges. Lean casts n and the three function values to the reals before adding, taking powers and dividing. Every power has a natural exponent.",
+          "definitions": "The totient counts positive integers up to n coprime to n. Dedekind psi multiplies p^(v_p(n)−1)(p+1) over distinct prime divisors p. Sigma sums the positive divisors of n.",
+          "hypotheses": "Independent integers n ≥ 2 and k ≥ 1, with inclusive bounds. The numerical checks for prime n mentioned in §4 motivate the conjecture.",
+          "reviewer": "site-review-LUFkjGNCRSfDbDswGmSrg2XwDFrA9Ket8qUUwd4MFa0",
+          "scope": "The complete lower bound in the numbered Conjecture 3. At k=1 the right numerator expands to 3n³+3n²+3n+1 and the right denominator to n³+n², yielding equation (11) of Theorem 3.",
+          "source_statement": "Stoyan Dimitrov and Meglena Lazarova, Mathematics 14(21), 3935 (2026), DOI 10.3390/math14213935, §4, Conjecture 3, p. 13. Section 1, pp. 1–2, defines the arithmetic functions."
+        },
+        "dependencies": "Mathlib supplies Nat.totient, Nat.primeFactors, Nat.factorization, ArithmeticFunction.sigma, real coercions, powers and division. The target independently elaborates without the upstream proof import.",
+        "domains": "The natural binders with lower bounds represent exactly the source integer ranges. Lean casts n and the three function values to the reals before adding, taking powers and dividing. Every power has a natural exponent.",
+        "evidence": {
+          "audit_sha256": "369996cbd876caee54c92956242e849b8513d064e53be3008cdd752ef96f95ac",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f69dd39ab06991e1ec7645de084983e636bd576985327afdbbf09521b2dd69f9"
+        },
+        "nonvacuity": "For n≥2 the totient counts 1, each factor in the Dedekind psi product is positive, and the sum of positive divisors includes 1. Thus all three pairwise sums, n and n+1 are positive and both denominators are positive.",
+        "preparer": "site-publication-2632feeb27081017e4f13daa8fc4da6a9a863ad7",
+        "reviewer": "site-review-LUFkjGNCRSfDbDswGmSrg2XwDFrA9Ket8qUUwd4MFa0",
+        "source_sha256": "a2778f8388b582a978f2351871cf3a8869309459b9f19a75776fd7734e2987a8",
+        "target_digest": "aa5d20124c4636053757861a4cedf3c2ac6136c15af6fea15ffca1ee6d21eed5"
+      },
       "source": {
         "authors": [
           "Stoyan Dimitrov",
@@ -35,7 +59,7 @@
         "revision": "2632feeb27081017e4f13daa8fc4da6a9a863ad7",
         "sha256": "a2778f8388b582a978f2351871cf3a8869309459b9f19a75776fd7734e2987a8"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "aa5d20124c4636053757861a4cedf3c2ac6136c15af6fea15ffca1ee6d21eed5"
     }
   }

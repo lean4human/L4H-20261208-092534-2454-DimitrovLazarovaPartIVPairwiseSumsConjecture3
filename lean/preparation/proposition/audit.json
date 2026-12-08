@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The endpoint n=2, k=1 is included and has (φ,ψ,σ)=(1,3,3). Both sides equal 43/12. Composite n and k>1 are also included.",
+      "clause": "integer-ranges",
+      "conclusion": "The lower bound is asserted for all such pairs.",
+      "definitions": "Both variables have natural-number values throughout the allowed integer ranges.",
+      "dependencies": "Mathlib supplies Nat.totient, Nat.primeFactors, Nat.factorization, ArithmeticFunction.sigma, real coercions, powers and division. The target independently elaborates without the upstream proof import.",
+      "hypotheses": "The source ranges n≥2 and k≥1 suffice for all quantities and divisions in this clause.",
+      "nonvacuity": "For n≥2 the totient counts 1, each factor in the Dedekind psi product is positive, and the sum of positive divisors includes 1. Thus all three pairwise sums, n and n+1 are positive and both denominators are positive.",
+      "quantifiers": "Each n in the natural numbers satisfying 2 ≤ n and each independent k satisfying 1 ≤ k is included.",
+      "scope_and_credit": "Dimitrov and Lazarova posed Conjecture 3 in §4 of the version of record dated 28 October 2026. Their Theorem 3 gives k=1. The subsequent fixed TrureTuring declaration DimitrovPartIVC3.result covers the entire conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The endpoint n=2, k=1 is included and has (φ,ψ,σ)=(1,3,3). Both sides equal 43/12. Composite n and k>1 are also included.",
+      "clause": "euler-totient",
+      "conclusion": "The real cast provides φ(n) in the two pairwise sums that contain it.",
+      "definitions": "Nat.totient counts the same coprime integers. Its count on the half-open interval [0,n) agrees with (0,n] for n≥2 because neither 0 nor n is coprime to n.",
+      "dependencies": "Mathlib supplies Nat.totient, Nat.primeFactors, Nat.factorization, ArithmeticFunction.sigma, real coercions, powers and division. The target independently elaborates without the upstream proof import.",
+      "hypotheses": "The source ranges n≥2 and k≥1 suffice for all quantities and divisions in this clause.",
+      "nonvacuity": "For n≥2 the totient counts 1, each factor in the Dedekind psi product is positive, and the sum of positive divisors includes 1. Thus all three pairwise sums, n and n+1 are positive and both denominators are positive.",
+      "quantifiers": "Each n in the natural numbers satisfying 2 ≤ n and each independent k satisfying 1 ≤ k is included.",
+      "scope_and_credit": "Dimitrov and Lazarova posed Conjecture 3 in §4 of the version of record dated 28 October 2026. Their Theorem 3 gives k=1. The subsequent fixed TrureTuring declaration DimitrovPartIVC3.result covers the entire conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The endpoint n=2, k=1 is included and has (φ,ψ,σ)=(1,3,3). Both sides equal 43/12. Composite n and k>1 are also included.",
+      "clause": "dedekind-psi",
+      "conclusion": "The product supplies ψ(n) in the two pairwise sums that contain it.",
+      "definitions": "Nat.primeFactors enumerates the distinct prime divisors. For each listed prime Nat.factorization gives v_p(n)≥1, so natural subtraction computes v_p(n)−1 exactly.",
+      "dependencies": "Mathlib supplies Nat.totient, Nat.primeFactors, Nat.factorization, ArithmeticFunction.sigma, real coercions, powers and division. The target independently elaborates without the upstream proof import.",
+      "hypotheses": "The source ranges n≥2 and k≥1 suffice for all quantities and divisions in this clause.",
+      "nonvacuity": "For n≥2 the totient counts 1, each factor in the Dedekind psi product is positive, and the sum of positive divisors includes 1. Thus all three pairwise sums, n and n+1 are positive and both denominators are positive.",
+      "quantifiers": "Each n in the natural numbers satisfying 2 ≤ n and each independent k satisfying 1 ≤ k is included.",
+      "scope_and_credit": "Dimitrov and Lazarova posed Conjecture 3 in §4 of the version of record dated 28 October 2026. Their Theorem 3 gives k=1. The subsequent fixed TrureTuring declaration DimitrovPartIVC3.result covers the entire conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The endpoint n=2, k=1 is included and has (φ,ψ,σ)=(1,3,3). Both sides equal 43/12. Composite n and k>1 are also included.",
+      "clause": "sum-of-positive-divisors",
+      "conclusion": "The real cast provides σ(n) in the two pairwise sums that contain it.",
+      "definitions": "Mathlib sigma_one_apply identifies ArithmeticFunction.sigma 1 n with the sum of the positive divisors of n.",
+      "dependencies": "Mathlib supplies Nat.totient, Nat.primeFactors, Nat.factorization, ArithmeticFunction.sigma, real coercions, powers and division. The target independently elaborates without the upstream proof import.",
+      "hypotheses": "The source ranges n≥2 and k≥1 suffice for all quantities and divisions in this clause.",
+      "nonvacuity": "For n≥2 the totient counts 1, each factor in the Dedekind psi product is positive, and the sum of positive divisors includes 1. Thus all three pairwise sums, n and n+1 are positive and both denominators are positive.",
+      "quantifiers": "Each n in the natural numbers satisfying 2 ≤ n and each independent k satisfying 1 ≤ k is included.",
+      "scope_and_credit": "Dimitrov and Lazarova posed Conjecture 3 in §4 of the version of record dated 28 October 2026. Their Theorem 3 gives k=1. The subsequent fixed TrureTuring declaration DimitrovPartIVC3.result covers the entire conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The endpoint n=2, k=1 is included and has (φ,ψ,σ)=(1,3,3). Both sides equal 43/12. Composite n and k>1 are also included.",
+      "clause": "left-quotient",
+      "conclusion": "The numerator adds the three 3k-th powers, and the denominator multiplies the same bases each to power k.",
+      "definitions": "The whole sums φ+ψ, ψ+σ and φ+σ are the three real bases.",
+      "dependencies": "Mathlib supplies Nat.totient, Nat.primeFactors, Nat.factorization, ArithmeticFunction.sigma, real coercions, powers and division. The target independently elaborates without the upstream proof import.",
+      "hypotheses": "The source ranges n≥2 and k≥1 suffice for all quantities and divisions in this clause.",
+      "nonvacuity": "For n≥2 the totient counts 1, each factor in the Dedekind psi product is positive, and the sum of positive divisors includes 1. Thus all three pairwise sums, n and n+1 are positive and both denominators are positive.",
+      "quantifiers": "Each n in the natural numbers satisfying 2 ≤ n and each independent k satisfying 1 ≤ k is included.",
+      "scope_and_credit": "Dimitrov and Lazarova posed Conjecture 3 in §4 of the version of record dated 28 October 2026. Their Theorem 3 gives k=1. The subsequent fixed TrureTuring declaration DimitrovPartIVC3.result covers the entire conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The endpoint n=2, k=1 is included and has (φ,ψ,σ)=(1,3,3). Both sides equal 43/12. Composite n and k>1 are also included.",
+      "clause": "right-bound-and-direction",
+      "conclusion": "The ≥ direction, coefficient 2, and exponents 3k, 2k and k on the right match the displayed bound.",
+      "definitions": "N is n cast to the reals. N+1 is the real cast of the source integer n+1.",
+      "dependencies": "Mathlib supplies Nat.totient, Nat.primeFactors, Nat.factorization, ArithmeticFunction.sigma, real coercions, powers and division. The target independently elaborates without the upstream proof import.",
+      "hypotheses": "The source ranges n≥2 and k≥1 suffice for all quantities and divisions in this clause.",
+      "nonvacuity": "For n≥2 the totient counts 1, each factor in the Dedekind psi product is positive, and the sum of positive divisors includes 1. Thus all three pairwise sums, n and n+1 are positive and both denominators are positive.",
+      "quantifiers": "Each n in the natural numbers satisfying 2 ≤ n and each independent k satisfying 1 ≤ k is included.",
+      "scope_and_credit": "Dimitrov and Lazarova posed Conjecture 3 in §4 of the version of record dated 28 October 2026. Their Theorem 3 gives k=1. The subsequent fixed TrureTuring declaration DimitrovPartIVC3.result covers the entire conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f69dd39ab06991e1ec7645de084983e636bd576985327afdbbf09521b2dd69f9",
+  "repository": "lean4human/L4H-20261208-092534-2454-DimitrovLazarovaPartIVPairwiseSumsConjecture3",
+  "reviewer_operation": "site-review-LUFkjGNCRSfDbDswGmSrg2XwDFrA9Ket8qUUwd4MFa0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared the publisher PDF at §4 Conjecture 3 with the bilingual publication request, the manuscript and the registered Lean file at the immutable publication commit. Section 1 gives precisely the three arithmetic functions and the conjecture gives one inequality with independent integer lower bounds on n and k. The frozen statement preserves both quotients term by term and the weak inequality. The prime checks in the introduction to §4 are motivation. Section 5 records the four conjectures as open in this version. The broader conclusion for arbitrary positive k is the conjecture, and Theorem 3 specializes it to k=1. The other three Part 4 conjectures and the earlier Part 3 inequalities address distinct formulas. I independently compiled the frozen target with Lean 4.35.0 and the pinned Mathlib.",
+  "source_digest": "a2778f8388b582a978f2351871cf3a8869309459b9f19a75776fd7734e2987a8",
+  "target_id": "proposition"
+}
